@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style(2).css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 WanderGo Travels</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#packages">Packages</a>
+            <a href="#preferences">Preferences</a>
+        </nav>
+
+        <button id="themeBtn" type="button">🌙 Toggle Theme</button>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <h2>Explore the World with WanderGo</h2>
+
+            <p id="offer">Loading today's special offer...</p>
+
+            <button id="startBtn" type="button">
+                Start Your Journey
+            </button>
+
+            <p id="welcome" aria-live="polite"></p>
+        </section>
+
+        <section id="packages">
+            <h2>Available Travel Packages</h2>
+
+            <div id="loading">Loading travel packages...</div>
+
+            <div id="packageContainer"></div>
+
+            <p id="error" role="alert"></p>
+        </section>
+
+        <section id="preferences">
+            <h2>Your Travel Preferences</h2>
+
+            <label for="destination">Select Destination:</label>
+
+            <select id="destination">
+                <option value="">-- Select Destination --</option>
+                <option value="Paris">Paris</option>
+                <option value="Dubai">Dubai</option>
+                <option value="Bali">Bali</option>
+                <option value="Switzerland">Switzerland</option>
+            </select>
+
+            <br><br>
+
+            <button id="saveBtn" type="button">
+                Save Preference
+            </button>
+
+            <p id="savedMessage" aria-live="polite"></p>
+            <p id="sessionInfo"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 WanderGo Travels Pvt. Ltd.</p>
+    </footer>
+
+    <script src="script(3).js"></script>
+
+</body>
+</html>

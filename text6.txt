@@ -1,0 +1,13 @@
+No.	Changes
+
+1	Corrected HTML file connections.
+2	Improved HTML structure and added accessibility features.
+3	Improved special offer messages using textContent.
+4	Improved callback function and journey welcome message.
+5	Added error handling in Fetch API.
+6	Improved display of travel package cards.
+7	Added safer creation of package details using JavaScript DOM methods.
+8	Improved destination preference saving using Local Storage.
+9	Improved session visit counter.
+10	Improved dark and light theme functionality.
+11	Improved CSS design, hover effects and mobile responsiveness.
